@@ -8,27 +8,27 @@ Usage: map.rb FM3.119_ASDC2_I0025 OP06800 54894.50 54921.50 351.28925 40.138743 
 
 The mandatory parameters are:
 
-filter directory, use FM3.119_ASDC2_I0025 on agileobs
-output file name prefix
-time start: contact or TT or MJD or UTC (default TT, use timetype)
-time end: contact or TT or MJD or UTC (default TT, use timetype)
-l (map center)
-b (map center)
+* filter directory, use FM3.119_ASDC2_I0025 on agileobs
+* output file name prefix
+* time start: contact or TT or MJD or UTC (default TT, use timetype)
+* time end: contact or TT or MJD or UTC (default TT, use timetype)
+* l (map center)
+* b (map center)
 
 Additional parameters which have a default value are:
 
-timetype=TT
-mapsize=50
-emin=100
-emax=50000
-fovradmin=0
-fovradmax=60
-mapsize=40
-binsize=0.3
-albedorad=80
-energybin=1
-skytype=4 (select the matrices for the diffuse emission. We must use always 4.)
-dq=0
+1. timetype=TT
+1. mapsize=50
+1. emin=100
+1. emax=50000
+1. fovradmin=0
+1. fovradmax=60
+1. mapsize=40
+1. binsize=0.3
+1. albedorad=80
+1. energybin=1
+1. skytype=4 (select the matrices for the diffuse emission. We must use always 4.)
+1. dq=0
 
 
 
