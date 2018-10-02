@@ -57,6 +57,8 @@ map.rb is the tool used for cts, exp and gas map generation.
 28) skymapL: sky map low resolution
 29) skymapH: sky map high resolution
 
+### Data quality
+
 30) dq: data quality, default 0.
 	dq = 1 -> albedorad=80 ,fovradmax=60
 	dq = 2 -> albedorad=80 ,fovradmax=50
@@ -69,6 +71,9 @@ map.rb is the tool used for cts, exp and gas map generation.
 	dq = 9 -> albedorad=100 ,fovradmax=30
 	dq=0 use standard albedorad and fovradmax
 31) filtercode = 0 G+L+S, filtercode=5 only G
+
+### Aperture photometry
+
 32) execap, AP: exec aperture photometry (default 0) - 1 AP with FITS - 2 AP with telem
 33) timeslot, AP: timeslot for aperture photometry
 34) ranal, AP: radius of analysis to extract event, for aperture photometry
